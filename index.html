@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verdens Viktigste Pokal</title>
+  <meta name="description" content="Verdens Viktigste Pokal – ære til vinneren, motivasjon til resten." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+  <div class="gold-dust" aria-hidden="true"></div>
+  <div class="spotlight spotlight-one" aria-hidden="true"></div>
+  <div class="spotlight spotlight-two" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <header class="hero-header">
+      <div class="mini-crown">👑</div>
+      <p class="eyebrow">✨ Kun én kan være på toppen ✨</p>
+      <h1>Verdens Viktigste Pokal</h1>
+      <p class="subtitle">Ære til vinneren. Motivasjon til resten.</p>
+      <div class="sound-row">
+        <button id="soundToggle" class="ghost-button" type="button">🔊 Lyd på/av</button>
+        <a class="ghost-button" href="admin.html">🔒 Admin</a>
+      </div>
+    </header>
+
+    <section class="champion-stage" aria-label="Vinnerpokal">
+      <div id="championCard" class="champion-card">
+        <div class="floating-crown">👑</div>
+        <div id="bigTrophy" class="big-trophy" role="img" aria-label="Stor gullpokal">🏆</div>
+        <div class="shine" aria-hidden="true"></div>
+      </div>
+      <p class="label">Regjerende mester</p>
+      <h2 id="championName">Laster...</h2>
+      <div class="days-pill">
+        <span>Regjerende i</span>
+        <strong id="daysCount">0 dager</strong>
+      </div>
+      <p id="legendaryMessage" class="legendary hidden">👑 LEGENDARY CHAMPION 👑</p>
+    </section>
+
+    <section class="loser-section" aria-label="Sisteplass">
+      <div id="loserTrophy" class="loser-trophy" role="img" aria-label="Liten stygg pokal">🏆</div>
+      <p class="loser-label">Sisteplass</p>
+      <h3 id="loserName">Laster...</h3>
+      <p class="loser-caption">En liten pokal. En stor lærepenge.</p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="script.js"></script>
+</body>
+</html>

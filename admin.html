@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin – Verdens Viktigste Pokal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="admin-body">
+  <main class="admin-shell">
+    <a class="back-link" href="index.html">← Til pokalen</a>
+    <section id="loginPanel" class="admin-card">
+      <h1>🔒 Admin</h1>
+      <p>Skriv inn passord for å endre navnene. Standardpassordet er <strong>pokal</strong>. Endre det i <code>admin.js</code>.</p>
+      <label for="password">Passord</label>
+      <input id="password" type="password" autocomplete="current-password" placeholder="Passord" />
+      <button id="loginButton" type="button">Logg inn</button>
+      <p id="loginError" class="error hidden">Feil passord.</p>
+    </section>
+
+    <section id="editPanel" class="admin-card hidden">
+      <h1>🏆 Endre pokaler</h1>
+      <label for="championInput">Vinnernavn</label>
+      <input id="championInput" type="text" maxlength="40" />
+
+      <label for="loserInput">Sisteplassnavn</label>
+      <input id="loserInput" type="text" maxlength="40" />
+
+      <label for="sinceInput">Dato vinneren overtok</label>
+      <input id="sinceInput" type="date" />
+
+      <div class="admin-actions">
+        <button id="saveButton" type="button">💾 Lagre</button>
+        <button id="resetButton" type="button" class="danger">Nullstill</button>
+      </div>
+      <p class="help-text">Merk: Denne enkle gratisversjonen lagrer endringer i nettleseren. For at alle besøkende skal se samme navn, må filen senere kobles til en gratis database som Supabase/Firebase.</p>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
